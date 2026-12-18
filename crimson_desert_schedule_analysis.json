@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:02:42.837227+00:00",
+  "generated_at": "2026-12-18T20:20:38.445932+00:00",
   "source_files": {
     "steam": "steam_topseller_history.json",
     "ps": "bestseller_history.json",
@@ -2611,11 +2611,11 @@
     {
       "date": "2026-12-19",
       "day": 275,
-      "avg_rank": 30.36,
+      "avg_rank": 31.94,
       "best_snapshot_rank": 30.36,
-      "worst_snapshot_rank": 30.36,
-      "avg_countries_tracked": 28,
-      "snapshots": 1
+      "worst_snapshot_rank": 33.52,
+      "avg_countries_tracked": 28.5,
+      "snapshots": 2
     }
   ],
   "daily_average_rank_ps": [
